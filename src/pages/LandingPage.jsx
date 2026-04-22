@@ -17,12 +17,16 @@ import {
   YAxis,
   ResponsiveContainer,
 } from 'recharts';
+import { useNavigate } from 'react-router-dom';
 import Logo from '../components/Logo';
 import Button from '../components/Button';
 import Card from '../components/Card';
 import { MONTHLY_DATA } from '../data/mockData';
 
-export default function LandingPage({ onLogin, onDemo }) {
+export default function LandingPage() {
+  const navigate = useNavigate();
+  const onLogin = () => navigate('/login');
+  const onDemo = () => navigate('/signup');
   return (
     <div className="min-h-screen bg-neutral-50 relative overflow-hidden">
       {/* Décoration de fond */}
